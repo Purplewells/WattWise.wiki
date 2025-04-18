@@ -1,4 +1,4 @@
-## Benefits of a High-Level Sequence Diagram
+## Architectural communication of a High-Level Process Flow
 This sequence diagram illustrates the core flow and the interaction between key system components or actors over time. It’s especially useful in the early stages of planning or pitching a system.
 ### High-Level Design
 ```mermaid
