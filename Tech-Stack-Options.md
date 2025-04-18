@@ -58,7 +58,7 @@
 | Data Visualization    | D3.js, Chart.js, Power BI    | Usage trends, billing charts                   |
 
 
-## 🧱 Tech Stack Comparison for WattWise
+# 🧱 Tech Stack Comparison for WattWise
 
 This table compares tech stack components for implementing the **WattWise Smart Electricity Management System**, considering Budget, Development Speed, and Maintainability.
 
