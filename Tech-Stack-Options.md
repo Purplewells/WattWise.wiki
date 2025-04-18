@@ -1,4 +1,4 @@
-# 🧱 WattWise: Smart Electricity Management – Tech Stack Options
+# 🧱 WattWise: – Tech Stack Options
 
 ## 1. IoT Hardware & Communication Layer
 
