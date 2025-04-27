@@ -8,15 +8,15 @@ They help teams understand:
 
 ## 👥 End Users (Tenants / Homeowners)
 
- 🧍‍♂️ As a tenant,
+ As a tenant,
 - I want to see my real-time electricity usage,  
   so that I can manage my consumption more effectively.
 
-### 🧍‍♂️ As a tenant,
+As a tenant,
 - I want to receive alerts when my credit is running low,  
   so that I can top up in time to avoid blackouts.
 
-### 🧍‍♂️ As a tenant,
+**As a tenant**,
 - I want to top up my prepaid meter using Mobile Money,  
   so that I don’t have to visit an office physically.
 
