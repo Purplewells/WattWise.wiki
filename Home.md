@@ -75,11 +75,11 @@ As a landlord,
 
 ## Optional Extensions
 
-### 🗺️ As a user,
+As a user,
 - I want to view outages and usage history on a map,  
   so that I can understand how my neighbourhood compares.
 
-📊 As an analyst,
+As an analyst,
 - I want to export data to CSV or Excel,  
   so that I can use it in custom reporting tools.
 
