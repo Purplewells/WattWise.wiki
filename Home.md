@@ -28,15 +28,15 @@ As a tenant,
 
 ## 🏘️ Landlords / Property Managers
 
-### 🧑‍💼 As a landlord,
+As a landlord,
 - I want to remotely monitor tenants' electricity usage,  
   so that I can track energy costs per unit.
 
-### 🧑‍💼 As a landlord,
+As a landlord,
 - I want to detect tampering or meter bypass,  
   so that I can prevent power theft and protect my revenue.
 
-### 🧑‍💼 As a landlord,
+As a landlord,
 - I want to receive reports on power outages and overuse,  
   so that I can plan maintenance and billing.
 
@@ -44,11 +44,11 @@ As a tenant,
 
 ## ⚡ Utility Providers / Energy Partners
 
-### 🏢 As a utility company,
+🏢 As a utility company,
 - I want to view real-time consumption data from all connected smart meters,  
   so that I can optimize grid supply and demand.
 
-### 🏢 As a utility company,
+🏢 As a utility company,
 - I want to be alerted to regional blackouts and tampering attempts,  
   so that we can respond quickly and reduce downtime.
 
