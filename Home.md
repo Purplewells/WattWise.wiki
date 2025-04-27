@@ -52,37 +52,35 @@ As a landlord,
 - I want to be alerted to regional blackouts and tampering attempts,  
   so that we can respond quickly and reduce downtime.
 
-### 🏢 As a utility company,
+🏢 As a utility company,
 - I want to analyze consumption trends,  
   so that we can improve service delivery and pricing strategy.
-
 ---
 
 ## 📱 System Admin / Support Staff
 
-### 👩‍💻 As a system admin,
+👩‍💻 As a system admin,
 - I want to register and onboard new smart meters,  
   so that users can activate their devices easily.
 
-### 👩‍💻 As a support agent,
+👩‍💻 As a support agent,
 - I want to troubleshoot issues reported through the app,  
   so that I can provide fast technical assistance.
 
-### 👩‍💻 As a platform manager,
+👩‍💻 As a platform manager,
 - I want to manage user roles and permissions,  
   so that different types of users have the right access.
 
 ---
 
-## 💬 Optional Extensions
+## Optional Extensions
 
 ### 🗺️ As a user,
 - I want to view outages and usage history on a map,  
-  so that I can understand how my neighborhood compares.
+  so that I can understand how my neighbourhood compares.
 
-### 📊 As an analyst,
+📊 As an analyst,
 - I want to export data to CSV or Excel,  
   so that I can use it in custom reporting tools.
 
----
 
