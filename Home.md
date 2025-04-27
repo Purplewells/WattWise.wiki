@@ -16,11 +16,11 @@ As a tenant,
 - I want to receive alerts when my credit is running low,  
   so that I can top up in time to avoid blackouts.
 
-**As a tenant**,
+As a tenant,
 - I want to top up my prepaid meter using Mobile Money,  
   so that I don’t have to visit an office physically.
 
-### 🧍‍♂️ As a tenant,
+**As a tenant**,
 - I want to set auto-top-up rules,  
   so that I never run out of electricity credit.
 
