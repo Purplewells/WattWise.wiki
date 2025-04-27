@@ -8,7 +8,7 @@ They help teams understand:
 
 ## 👥 End Users (Tenants / Homeowners)
 
-### 🧍‍♂️ As a tenant,
+ 🧍‍♂️ As a tenant,
 - I want to see my real-time electricity usage,  
   so that I can manage my consumption more effectively.
 
