@@ -26,7 +26,7 @@ As a tenant,
 
 ---
 
-## 🏘️ Landlords / Property Managers
+## 🏘️ Landlords
 
 As a landlord,
 - I want to remotely monitor tenants' electricity usage,  
@@ -42,7 +42,7 @@ As a landlord,
 
 ---
 
-## ⚡ Utility Providers / Energy Partners
+## ⚡ Utility Providers
 
 🏢 As a utility company,
 - I want to view real-time consumption data from all connected smart meters,  
@@ -57,7 +57,7 @@ As a landlord,
   so that we can improve service delivery and pricing strategy.
 ---
 
-## 📱 System Admin / Support Staff
+## 📱 Support Staff
 
 👩‍💻 As a system admin,
 - I want to register and onboard new smart meters,  
